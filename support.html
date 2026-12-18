@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Feather</title>
+<meta name="description" content="Help with Feather, the PDF reader with Markdown notes for Mac.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="index.html"><img src="icon.png" alt=""></a>
+  <a class="name" href="index.html">Feather</a>
+  <nav>
+    <a href="support.html" aria-current="page">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
+<main>
+  <h1>Support</h1>
+  <p class="lead">Answers to common questions, and how to reach me if something isn't working.</p>
+  <p>Feather has a short guide built in: choose <strong>Help → Feather Guide</strong> (<kbd>⌘?</kbd>).</p>
+
+  <h2>Reading and annotating</h2>
+  <details>
+    <summary>How do I highlight, underline or add a note?</summary>
+    <p>Select text and press <kbd>⇧⌘H</kbd> to highlight it. The arrow beside the highlighter button offers five colours, underline and strikethrough. <kbd>⇧⌘N</kbd> adds a note beside the selected text. Every annotation is listed in the sidebar (<kbd>⌥⌘S</kbd>).</p>
+  </details>
+  <details>
+    <summary>How do I write or draw on a page?</summary>
+    <p>Click the pen button or press <kbd>⇧⌘I</kbd>. The arrow beside it chooses the pen, highlighter or eraser, and the colour and thickness. Press <kbd>Esc</kbd> to stop drawing. To draw with an Apple Pencil, use your iPad as a second display with Sidecar.</p>
+  </details>
+  <details>
+    <summary>My annotations disappeared when I reopened the PDF.</summary>
+    <p>Feather doesn't save over your PDF automatically. Press <kbd>⌘S</kbd> to save annotations into the PDF, or <kbd>⇧⌘S</kbd> to save a copy. If you close a PDF with unsaved changes, Feather asks first.</p>
+  </details>
+  <details>
+    <summary>How do I read at night or in sepia?</summary>
+    <p>Choose <strong>View → Page Colour</strong>. Printing always uses the page's own colours.</p>
+  </details>
+
+  <h2>Notes</h2>
+  <details>
+    <summary>How do I start taking notes?</summary>
+    <p>Press <kbd>⌥⌘N</kbd> for a new Markdown note in a tab. For links between notes, backlinks, tags, templates and Today's Note (<kbd>⇧⌘D</kbd>), choose a notes folder with <strong>File → Open Notes Folder…</strong>. Any folder works, including an existing Obsidian vault. Feather reads and writes plain <code>.md</code> files, so your notes stay usable in other apps.</p>
+  </details>
+  <details>
+    <summary>How do I link a note to a page in a PDF?</summary>
+    <p>Select text in a PDF and press <kbd>⇧⌘E</kbd>. The quote goes into your note with a link back to its page. You can also type links like <code>[[paper.pdf#page=12]]</code>. <strong>Window → Show Note Beside PDF</strong> puts the note and the PDF side by side.</p>
+  </details>
+  <details>
+    <summary>Feather asks me to select a file before opening a link.</summary>
+    <p>The Mac App Store version of Feather can only open files you have given it, which is how macOS keeps apps from reading your files without permission. If a note links to a PDF Feather has never opened, it asks you to select that PDF once, then remembers it. To avoid the question, keep your PDFs inside your notes folder, or open them in Feather once.</p>
+  </details>
+  <details>
+    <summary>Pictures in my note don't show.</summary>
+    <p>Feather shows pictures that are in your notes folder or beside the note. If a note is outside your notes folder, the App Store version may not be allowed to read the pictures beside it. Moving the note and its pictures into your notes folder fixes this. Pasted pictures are saved in an <code>attachments</code> folder.</p>
+  </details>
+
+  <h2>Signing PDFs</h2>
+  <details>
+    <summary>What is the difference between the two kinds of signature?</summary>
+    <p>The signature button adds a picture of your handwritten signature to the page. <strong>Annotate → Sign with Certificate…</strong> adds a digital signature using your certificate. It proves who signed and shows whether the document changed afterwards, and it is what offices and institutions usually ask for when they want a "digital signature".</p>
+  </details>
+  <details>
+    <summary>Feather says I have no certificate.</summary>
+    <p>Your certificate needs to be in Keychain Access, or on a card in a connected card reader. If you have a <code>.p12</code> or <code>.pfx</code> file, double-click it and enter its password to add it to your keychain. For an ID card, connect the reader and insert the card before choosing <strong>Sign with Certificate…</strong>. Feather lists only certificates that are valid and allowed for signing documents.</p>
+  </details>
+  <details>
+    <summary>Someone says my signature isn't valid, or isn't the kind they need.</summary>
+    <p>Feather adds a standard PDF signature (SHA-256) that Adobe Acrobat and other signature checkers can verify. Some checkers only trust certificates from authorities they recognise. Some institutions also require a stricter format, PAdES baseline with a timestamp from a timestamp authority, which Feather doesn't produce yet. For those, use the signing app your government or institution recommends.</p>
+  </details>
+  <details>
+    <summary>Feather won't save my changes to a signed PDF.</summary>
+    <p>Saving over a signed PDF would make its signatures invalid, so Feather offers to save your changes as a copy instead. The signed original stays as it is.</p>
+  </details>
+  <details>
+    <summary>The signature box doesn't show on a rotated page.</summary>
+    <p>Preview and Feather don't draw signature boxes on rotated pages. The signature is still there and still valid, and Adobe Acrobat shows the box.</p>
+  </details>
+
+  <h2>Purchases</h2>
+  <details>
+    <summary>How do I get a refund?</summary>
+    <p>Apple handles purchases and refunds for the Mac App Store. Request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+  </details>
+  <details>
+    <summary>Can I install Feather on more than one Mac?</summary>
+    <p>Yes. Install it on any Mac signed in with the Apple Account you bought it with, from the Mac App Store's Purchased page.</p>
+  </details>
+
+  <div class="contact">
+    <h2 style="margin-top:0">Still stuck?</h2>
+    <p>Email <a href="mailto:alestasg@gmail.com?subject=Feather%20support">alestasg@gmail.com</a>. It helps to include:</p>
+    <ul>
+      <li>your Feather version (<strong>Feather → About Feather</strong>) and macOS version (<strong>Apple menu → About This Mac</strong>);</li>
+      <li>what you did, what you expected and what happened instead;</li>
+      <li>a screenshot, and the PDF if you can share it.</li>
+    </ul>
+    <p style="margin-bottom:0">I read every message and usually reply within a few days.</p>
+  </div>
+</main>
+<footer>© 2026 George Alestas · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></footer>
+</body>
+</html>
